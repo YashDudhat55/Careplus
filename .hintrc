@@ -1,0 +1,16 @@
+{
+  "extends": [
+    "development"
+  ],
+  "hints": {
+    "axe/forms": "off",
+    "button-type": "off",
+    "axe/name-role-value": "off",
+    "axe/text-alternatives": "off",
+    "compat-api/css": "off",
+    "axe/parsing": "off",
+    "css-prefix-order": "off",
+    "detect-css-reflows/composite": "off",
+    "detect-css-reflows/paint": "off"
+  }
+}
